@@ -1,0 +1,6 @@
+.env
+.env.*
+!.env.example
+relay-data.json
+relay-data.json.tmp
+.DS_Store
