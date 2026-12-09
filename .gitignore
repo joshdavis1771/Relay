@@ -4,3 +4,5 @@
 relay-data.json
 relay-data.json.tmp
 .DS_Store
+node_modules/
+dist/

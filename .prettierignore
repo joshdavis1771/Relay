@@ -1,0 +1,3 @@
+dist/
+.openai/
+package-lock.json
